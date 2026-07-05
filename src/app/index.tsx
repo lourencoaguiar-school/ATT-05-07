@@ -78,23 +78,23 @@ export default function App() {
           </ScrollView>
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2721/2721264.png"
-            title="Lógica de Programação"
-            author="Edécio Fernando Iepsen"
+            image="https://conteudo.saraivaeducacao.com.br/wp-content/uploads/2022/07/livros-de-programacao-9.png"
+            title="Programação de Computadores Com C#"
+            author="José Augusto Novarro Garcia Manzano"
             rating="4.8"
           />
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"
-            title="Banco de Dados"
-            author="Elmasri / Navathe"
+            image="https://down-br.img.susercontent.com/file/db7e5eb4c60682cccb6edb15662f54f2"
+            title="Projetos com Python e Arduino"
+            author="Cláudio Luís Vieira Oliveira and Humberto Augusto Piovesana Zanetti"
             rating="4.6"
           />
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2920/2920349.png"
-            title="Engenharia de Software"
-            author="Ian Sommerville"
+            image="https://conteudo.saraivaeducacao.com.br/wp-content/uploads/2022/07/livros-de-programacao-6-300x300.png"
+            title="Aplicativos com Bootstrap e Angular"
+            author="Diego Zabot and Ecivaldo Matos"
             rating="4.7"
           />
         </ScrollView>
