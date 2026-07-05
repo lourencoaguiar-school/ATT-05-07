@@ -8,7 +8,7 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-const GREEN = "#00843D";
+const GREEN = "#6791b5";
 const DARK_GREEN = "#006B32";
 const LIGHT_GREEN = "#EAF7EF";
 
@@ -75,6 +75,7 @@ export default function App() {
             <Text style={styles.category}>Educação</Text>
             <Text style={styles.category}>Ciências</Text>
             <Text style={styles.category}>Gestão</Text>
+            <Text style={styles.category}>Financias</Text>
           </ScrollView>
 
           <BookCard
