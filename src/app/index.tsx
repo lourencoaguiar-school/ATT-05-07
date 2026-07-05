@@ -76,6 +76,7 @@ export default function App() {
             <Text style={styles.category}>Ciências</Text>
             <Text style={styles.category}>Gestão</Text>
             <Text style={styles.category}>Financias</Text>
+            <Text style={styles.category}>Terror</Text>
           </ScrollView>
 
           <BookCard
